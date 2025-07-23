@@ -12,7 +12,7 @@
 
 ### main      m.e.ash   oct 1969   main program (always in core storage)
 
-```fortran-77
+```fortran
       program PEPMAIN
  
       implicit none
