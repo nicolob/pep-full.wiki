@@ -84,8 +84,8 @@ plsrxxxx con(x)
 - [mvc](mvc)
 - [phsprm](phsprm)
 - [rbsprm](rbsprm)
-- shpprm
-- sptprm
+- [shpprm](shpprm)
+- [sptprm](sptprm)
 - [suicid](suicid)
 
 ## Called By
