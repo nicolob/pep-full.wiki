@@ -60,7 +60,7 @@ Upon exiting from the least squares analysis loop, one can:
 
 
 
-The [block](blokdata1) data subroutine for MAIN has comment cards listing
+The [block](blkdata1) data subroutine for MAIN has comment cards listing
 1. overlay structure of PEP;
 2. alphabetic list of all subroutines with for each subroutine
    its entry points, the overlay link in which it appears, the
@@ -72,20 +72,33 @@ The [block](blokdata1) data subroutine for MAIN has comment cards listing
 [INPUT](input) and its subroutines have comment cards explaining all the
 input control and data constants.
  
-
-
-
-
-
 ```fortran
-ICT(1) =-1 no comparison of theory and observation, no least squares
+c array dimensions
+      include 'globdefs.inc'
+
+c        commons
+      include 'bdctrl.inc'
+      include 'crdbuf.inc'
+      include 'fcntrl.inc'
+      include 'inodta.inc'
+      include 'namtim.inc'
+      include 'timstf.inc'
+```
+
+comment cards below explain control constants used in [main program](pepmain)
+for performing some or all of the options noted above.
+(duplicates of some of the comment cards in subroutine [input](input))
+
+
+
+* `ICT(1) =-1` no comparison of theory and observation, no least squares
 analysis
-ICT(1) = 0 comparison of theory and observation, no parameters
+* `ICT(1) = 0` comparison of theory and observation, no parameters
 adjusted
-ICT(1) =positive, maximum number of least squares iterations involving
+* `ICT(1) =positive`, maximum number of least squares iterations involving
 integration,comparison of theory and observation,solution
 of normal equations,adjustment of parameters
-```
+
 
 
 ```fortran
