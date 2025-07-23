@@ -30,38 +30,39 @@ the loop consists of
 3.  formation and solution of normal equations and adjustment of parameters.
 
 ```
-The perturbing planet data sets can be updated at the completion
-c     of each passage through the loop, but this feature is unused for
-c     now because of the n-body integration feature.
-c
-c     The time for each passage through the loop is printed out
-c     and tapes can be saved before starting the next loop if desired.
-c
-c     Upon exiting from the least squares analysis loop, one can:
-c           (1) compute theoretical value of dummy observations with
-c               newly adjusted parameters (skipped if no adjustments),
-c           (2) predict new observed minus theory from old observed
-c               minus theory, partials of observations and adjustments,
-c           (3) punch adjusted parameters in format required by input
-c               link so program can be restarted where this iteration
-c               stopped, and
-c           (4) calculate and save uncorrelated portion of observable
-c               partial derivatives (mutually exclusive with predict
-c               feature).
-c
-c     The block data subroutine for MAIN has comment cards listing
-c     (1) overlay structure of PEP;
-c     (2) alphabetic list of all subroutines with for each subroutine
-c         its entry points, the overlay link in which it appears, the
-c         subroutines which call it and the subroutines it calls;
-c     (3) alphabetic list of all labelled commons with for each labelled
-c         common its length (unreliable), the overlay link in which it
-c         appears and the subroutines which reference it.
-c
-c     INPUT and its subroutines have comment cards explaining all the
-c     input control and data constants.
-c
+      The perturbing planet data sets can be updated at the completion
+      of each passage through the loop, but this feature is unused for
+      now because of the n-body integration feature.
+ 
+      The time for each passage through the loop is printed out
+      and tapes can be saved before starting the next loop if desired.
+ 
+      Upon exiting from the least squares analysis loop, one can:
+            (1) compute theoretical value of dummy observations with
+                newly adjusted parameters (skipped if no adjustments),
+            (2) predict new observed minus theory from old observed
+                minus theory, partials of observations and adjustments,
+            (3) punch adjusted parameters in format required by input
+                link so program can be restarted where this iteration
+                stopped, and
+            (4) calculate and save uncorrelated portion of observable
+                partial derivatives (mutually exclusive with predict
+                feature).
 ```
+
+      The block data subroutine for MAIN has comment cards listing
+      (1) overlay structure of PEP;
+      (2) alphabetic list of all subroutines with for each subroutine
+          its entry points, the overlay link in which it appears, the
+          subroutines which call it and the subroutines it calls;
+      (3) alphabetic list of all labelled commons with for each labelled
+          common its length (unreliable), the overlay link in which it
+          appears and the subroutines which reference it.
+ 
+      INPUT and its subroutines have comment cards explaining all the
+      input control and data constants.
+ 
+
 
 ```
 Upon exiting from the least squares analysis loop, one can:
