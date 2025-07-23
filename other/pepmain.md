@@ -101,27 +101,27 @@ of normal equations,adjustment of parameters
 
 
 
-```fortran
-ICT(5) =-1 no initialization or forming of normal equations from
+
+* `ICT(5) =-1` no initialization or forming of normal equations from
 subset of saved normal equations
-ICT(5) = 0 initialize normal equations from subset of saved normal
+* `ICT(5) = 0` initialize normal equations from subset of saved normal
 equations, process additional observations and solve
 normal equations for ict(1).gt.0 and iterat=1,2,3,...
-ICT(5) = 1 for iterat=1, form normal equations from subset of saved
+* `ICT(5) = 1` for iterat=1, form normal equations from subset of saved
 normal equations and solve them if ict(1).gt.0 (for
 iterat.gt.1, behaves like ict(5)=-1 if ict(1).gt.1)
-ICT(5) = 2 for iterat=1, restore statistics, scale factors, solution
+* `ICT(5) = 2` for iterat=1, restore statistics, scale factors, solution
 and inverse of normal equations from saved quantities on
 data set jmat if ict(1).gt.0 (for
 iterat.gt.1, behaves like ict(5)=-1 if ict(1).gt.1)
-ICT(5) = 3 same as ict(5)=2, iterat=1 except go to compar link
+* `ICT(5) = 3` same as ict(5)=2, iterat=1 except go to compar link
 first to generate an observation library tape
-ICT(5) = 4 restore solution from dataset jmat plus zbar and
+* `ICT(5) = 4` restore solution from dataset jmat plus zbar and
 fbar-adjoint from partially prereduced normal equations
 on imat0.  enables computation of adjusts but not sigmas
 for "reduced away" parameters; uncertainty of predict
 cannot be calculated.
-```
+
 
 
 ```fortran
