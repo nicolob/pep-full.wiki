@@ -50,7 +50,7 @@ the loop consists of
                 feature).
 ```
 
-      The block data subroutine for MAIN has comment cards listing
+      The [block](blokdata1) data subroutine for MAIN has comment cards listing
       (1) overlay structure of PEP;
       (2) alphabetic list of all subroutines with for each subroutine
           its entry points, the overlay link in which it appears, the
