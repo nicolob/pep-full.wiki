@@ -2,9 +2,20 @@
 
 **Defined in:** `bodset.f`
 
+**Created:** 1968
+
 ## Description
 
-_No description available._
+
+ash/smith/connolly    oct. 1968   subroutine bodset
+setup routine for n-body integration
+m.e.ash   may 1974   asteroid perturbations added
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

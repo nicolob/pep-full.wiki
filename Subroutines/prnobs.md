@@ -2,9 +2,20 @@
 
 **Defined in:** `prnobs.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+ash/forni  august 1967  subroutine prnobs
+check for consistency and
+printout data for equinox-equator corrections,
+data for planetary phase corrections, and
+data for observation series changes,
+error weighting and dummy observations.
+
+## Included Files
+
+_None._
 
 ## Arguments
 

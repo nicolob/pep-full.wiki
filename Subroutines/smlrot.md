@@ -2,9 +2,19 @@
 
 **Defined in:** `smlrot.f`
 
+**Created:** 1971
+
 ## Description
 
-_No description available._
+
+m.e.ash    may 1971    subroutine smlrot
+multiply precession matrix by small rotations
+
+parameters
+
+## Included Files
+
+_None._
 
 ## Arguments
 

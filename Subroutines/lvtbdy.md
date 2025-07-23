@@ -2,9 +2,18 @@
 
 **Defined in:** `lvtbdy.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash    oct 1967    subroutine lvtbdy
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,17 @@
 
 **Defined in:** `derank.f`
 
+**Created:** 2007 Nov
+
 ## Description
 
-_No description available._
+derank - j.f.chandler - 2007 nov
+Solve normal equations by eigenvalue decomposition and elimination of
+a specified number of the smallest eigenvalues.
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,16 @@
 
 **Defined in:** `stoptc.f`
 
+**Created:** 1970
+
 ## Description
 
-_No description available._
+m.e.ash   june 1970   subroutine stoptc
+process angle observations from body other than earth
+
+## Included Files
+
+_None._
 
 ## Arguments
 

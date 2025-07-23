@@ -2,9 +2,20 @@
 
 **Defined in:** `bodout.f`
 
+**Created:** 1968
+
 ## Description
 
-_No description available._
+
+ash/smith/connolly    may 1968    subroutine bodout
+output routine for n-body integration
+
+
+array dimensions
+
+## Included Files
+
+- `globdefs.inc`
 
 ## Arguments
 

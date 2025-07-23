@@ -2,9 +2,16 @@
 
 **Defined in:** `eigdis.f`
 
+**Created:** 1978
+
 ## Description
 
-_No description available._
+paul macneil  oct 13, 1978
+debug for kalman filter
+
+## Included Files
+
+_None._
 
 ## Arguments
 

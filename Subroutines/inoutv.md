@@ -4,7 +4,12 @@
 
 ## Description
 
-_No description available._
+dummy routine (nominally to verify
+that a tape or disk is read/write)
+
+## Included Files
+
+_None._
 
 ## Arguments
 

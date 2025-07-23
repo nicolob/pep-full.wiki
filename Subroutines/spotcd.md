@@ -2,9 +2,19 @@
 
 **Defined in:** `spotcd.f`
 
+**Created:** 1971
+
 ## Description
 
-_No description available._
+
+m.ash   oct 1971   subroutine spotcd
+calculate observed spot coordinates
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

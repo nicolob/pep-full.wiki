@@ -2,9 +2,19 @@
 
 **Defined in:** `nutat.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash   oct 1967    subroutine nutat
+evaluate earth nutation in seconds of arc
+(explanatory supplement to the ephemeris, pp.44-45)
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

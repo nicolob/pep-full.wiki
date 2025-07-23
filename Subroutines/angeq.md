@@ -2,9 +2,17 @@
 
 **Defined in:** `angeq.f`
 
+**Created:** 1979 February
+
 ## Description
 
-_No description available._
+j.f.chandler - 1979 february - subroutine angeq
+compute photographic observables
+derived from subr. angle
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,19 @@
 
 **Defined in:** `adjspt.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+ash/forni  october 1967  subroutine adjspt
+adjust spot coordinates on given body
+
+parameters
+
+## Included Files
+
+_None._
 
 ## Arguments
 

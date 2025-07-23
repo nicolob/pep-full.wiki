@@ -2,9 +2,20 @@
 
 **Defined in:** `adjast.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.ash   sept 1967    subroutine adjast
+calculate adjustment to parameter and standard deviation
+increment counters
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

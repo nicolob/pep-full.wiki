@@ -2,9 +2,19 @@
 
 **Defined in:** `adjrbs.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+ash/forni  october 1967  subroutine adjrbs
+adjust planetary radar observation biases
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

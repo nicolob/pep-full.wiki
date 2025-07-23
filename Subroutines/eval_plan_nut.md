@@ -4,7 +4,11 @@
 
 ## Description
 
-_No description available._
+arg = cos(arg)
+
+## Included Files
+
+_None._
 
 ## Arguments
 

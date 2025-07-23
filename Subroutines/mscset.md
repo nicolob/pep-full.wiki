@@ -2,9 +2,15 @@
 
 **Defined in:** `mscset.f`
 
+**Created:** 1993
+
 ## Description
 
-_No description available._
+m.ash   jan 1993    setup central body masscon quantities
+
+## Included Files
+
+_None._
 
 ## Arguments
 

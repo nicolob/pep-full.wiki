@@ -2,9 +2,18 @@
 
 **Defined in:** `bdyprm.f`
 
+**Created:** 1973
+
 ## Description
 
-_No description available._
+
+d. white  april 1973  subroutine bdyprm
+
+generates names for ic's and con's
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,20 @@
 
 **Defined in:** `linchk.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+ash/forni  october 1967  subroutine linchk
+to write or not to write a blank line is the question
+
+
+array dimensions
+
+## Included Files
+
+- `globdefs.inc`
 
 ## Arguments
 

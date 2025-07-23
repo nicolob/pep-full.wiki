@@ -2,9 +2,19 @@
 
 **Defined in:** `prces.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash   aug 1967   subroutine prces
+determination of precession matrix and sine and cosine of
+mean obliquity from series expansions
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

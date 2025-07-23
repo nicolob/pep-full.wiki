@@ -2,9 +2,20 @@
 
 **Defined in:** `emreed.f`
 
+**Created:** 1966
+
 ## Description
 
-_No description available._
+
+m.e.ash, a.d.rasinski   may 1966    subroutine emreed
+earth-moon barycenter tape is read either forward or backward in
+time
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

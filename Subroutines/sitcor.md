@@ -2,9 +2,17 @@
 
 **Defined in:** `sitcor.f`
 
+**Created:** 1966
+
 ## Description
 
-_No description available._
+m.e.ash   nov 1966    subroutine sitcor
+coordinates referred to mean equinox and equator of reference epoch
+determined for site n.
+
+## Included Files
+
+_None._
 
 ## Arguments
 

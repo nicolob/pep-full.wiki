@@ -2,9 +2,16 @@
 
 **Defined in:** `sotrp.f`
 
+**Created:** 1983 Aug
+
 ## Description
 
-_No description available._
+subroutine SOTRP - J.F.Chandler - 1983 Aug
+based on 'SOLCNT' - M.E.Ash - 1971 Dec
+
+## Included Files
+
+_None._
 
 ## Arguments
 

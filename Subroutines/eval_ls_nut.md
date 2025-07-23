@@ -4,7 +4,11 @@
 
 ## Description
 
-_No description available._
+ent = (epoch-DJ2000) / 36525d0
+
+## Included Files
+
+_None._
 
 ## Arguments
 

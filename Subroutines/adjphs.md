@@ -2,9 +2,19 @@
 
 **Defined in:** `adjphs.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+ash/forni october 1967  subroutine adjphs
+adjust planetary optical observation phase corrections
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

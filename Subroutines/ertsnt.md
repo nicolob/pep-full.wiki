@@ -2,9 +2,18 @@
 
 **Defined in:** `ertsnt.f`
 
+**Created:** 1971
+
 ## Description
 
-_No description available._
+
+m.e.ash   dec 1971    subroutine ertsnt
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

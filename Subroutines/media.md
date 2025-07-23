@@ -2,9 +2,18 @@
 
 **Defined in:** `media.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+m.e.ash   sept 1967     subroutine media
+effect of interplanetary media (plasma) on time delay and doppler
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

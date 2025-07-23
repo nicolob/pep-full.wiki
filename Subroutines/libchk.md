@@ -2,9 +2,18 @@
 
 **Defined in:** `libchk.f`
 
+**Created:** 1968
+
 ## Description
 
-_No description available._
+
+m.e.ash    dec 1968      subroutine libchk
+check consistency of control vectors on observation library tape
+insert initial conditions from observation library tape
+
+## Included Files
+
+_None._
 
 ## Arguments
 

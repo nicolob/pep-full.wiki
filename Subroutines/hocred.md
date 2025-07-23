@@ -2,9 +2,16 @@
 
 **Defined in:** `hocred.f`
 
+**Created:** 2012/11
+
 ## Description
 
-_No description available._
+subroutine hocred - j.f.chandler - 2012/11/29
+read external file of corrections to lunar libration
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -4,7 +4,14 @@
 
 ## Description
 
-_No description available._
+ash/becker/amuchastegui/friedman - 12/69 - subroutine sbset
+setup computations for satellite or probe numerical integration
+
+array dimensions
+
+## Included Files
+
+- `globdefs.inc`
 
 ## Arguments
 

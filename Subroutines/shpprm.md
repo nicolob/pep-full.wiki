@@ -4,7 +4,14 @@
 
 ## Description
 
-_No description available._
+
+subroutine shpprm       6/76   s.brody
+generates names for shape models with nshp gt 0
+(spherical harmonics names (nshp=0) done in hrmprm)
+
+## Included Files
+
+_None._
 
 ## Arguments
 

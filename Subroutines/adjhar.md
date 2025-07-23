@@ -2,9 +2,19 @@
 
 **Defined in:** `adjhar.f`
 
+**Created:** 1969
+
 ## Description
 
-_No description available._
+
+m.e.ash   june 1969   subroutine adjhar
+adjust gravitational potential harmonic coefficients
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

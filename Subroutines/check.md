@@ -2,9 +2,17 @@
 
 **Defined in:** `check.f`
 
+**Created:** 1969
+
 ## Description
 
-_No description available._
+
+m.e.ash  sept 1969   subroutine check
+check of consistency of input data and calculation of nparam
+
+## Included Files
+
+_None._
 
 ## Arguments
 

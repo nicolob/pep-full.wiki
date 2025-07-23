@@ -4,7 +4,15 @@
 
 ## Description
 
-_No description available._
+
+w.b. smith  subroutine rroad    11-15-68
+royal road (second sum) method of numerical integration
+
+argument
+
+## Included Files
+
+_None._
 
 ## Arguments
 

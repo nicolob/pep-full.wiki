@@ -2,9 +2,16 @@
 
 **Defined in:** `sidtim.f`
 
+**Created:** 1964
+
 ## Description
 
-_No description available._
+
+m.e.ash and r.a.goldstein   july 1964  subroutine sidtim
+
+## Included Files
+
+_None._
 
 ## Arguments
 

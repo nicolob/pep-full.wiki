@@ -2,9 +2,15 @@
 
 **Defined in:** `phscor.f`
 
+**Created:** 1977 Aug
+
 ## Description
 
-_No description available._
+subroutine phscor - j.f.chandler, 1977 aug
+
+## Included Files
+
+_None._
 
 ## Arguments
 

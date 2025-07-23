@@ -2,9 +2,20 @@
 
 **Defined in:** `nrmset.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash    feb 1967    subroutine nrmset
+the right side and the lower diagonal half of the symmetric
+coefficient matrix of the normal equations are initialized
+
+parameters
+
+## Included Files
+
+_None._
 
 ## Arguments
 

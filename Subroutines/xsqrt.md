@@ -2,9 +2,18 @@
 
 **Defined in:** `xsqrt.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+ash/forni  february 1967   subroutine xsqrt
+extended precision calcualtion of a= sqrt(b)
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,19 @@
 
 **Defined in:** `snorm5.f`
 
+**Created:** 1972
+
 ## Description
 
-_No description available._
+
+m.ash   jan 1972    subroutine snorm5
+clean up solution, calculate error in solution
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

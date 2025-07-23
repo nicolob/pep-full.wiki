@@ -2,9 +2,15 @@
 
 **Defined in:** `rotat.f`
 
+**Created:** 1969
+
 ## Description
 
-_No description available._
+m.e.ash    aug 1969     subroutine rotat
+
+## Included Files
+
+- `inodta.inc`
 
 ## Arguments
 

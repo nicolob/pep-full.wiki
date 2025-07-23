@@ -2,9 +2,16 @@
 
 **Defined in:** `prnstr.f`
 
+**Created:** 1983 Jan
+
 ## Description
 
-_No description available._
+subr. prnstr - j.f.chandler - 1983 jan
+print input star catalog error models, if any
+
+## Included Files
+
+_None._
 
 ## Arguments
 

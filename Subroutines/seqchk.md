@@ -2,9 +2,17 @@
 
 **Defined in:** `seqchk.f`
 
+**Created:** 1979 Sep
+
 ## Description
 
-_No description available._
+subroutine seqchk - j.f. chandler - 1979 sep
+check for input planet numbers and series sequencing
+for compar link.
+
+## Included Files
+
+_None._
 
 ## Arguments
 

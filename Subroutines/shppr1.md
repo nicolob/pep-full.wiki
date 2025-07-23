@@ -2,9 +2,18 @@
 
 **Defined in:** `shppr1.f`
 
+**Created:** 1970
+
 ## Description
 
-_No description available._
+ash/cappallo   subroutine shppr1     september 1970
+shppr1 takes partial wrt first couple of shape harmonic coeffs.
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

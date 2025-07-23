@@ -2,9 +2,17 @@
 
 **Defined in:** `sdeldp.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash   oct 1967    subroutine sdeldp
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

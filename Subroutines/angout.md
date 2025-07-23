@@ -2,9 +2,19 @@
 
 **Defined in:** `angout.f`
 
+**Created:** 1975
+
 ## Description
 
-_No description available._
+
+m.ash   may 1975   subroutine angout
+calculate angles and range and their rates of change
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

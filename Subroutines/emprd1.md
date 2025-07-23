@@ -2,9 +2,17 @@
 
 **Defined in:** `emprd1.f`
 
+**Created:** 1976
+
 ## Description
 
-_No description available._
+r.w.king  sept 1976     subroutine emprd1
+first five records of earth-moon barycenter tape are read
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

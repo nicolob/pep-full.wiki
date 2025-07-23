@@ -2,9 +2,15 @@
 
 **Defined in:** `skycor.f`
 
+**Created:** 1983 Jan
+
 ## Description
 
-_No description available._
+subr. skycor - j.f.chandler - 1983 jan
+
+## Included Files
+
+_None._
 
 ## Arguments
 

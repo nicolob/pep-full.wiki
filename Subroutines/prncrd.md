@@ -2,9 +2,16 @@
 
 **Defined in:** `prncrd.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+ash/forni  october 1967  subroutine prncrd
+printout for observing sites and spots on observed bodies
+
+## Included Files
+
+_None._
 
 ## Arguments
 

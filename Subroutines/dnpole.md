@@ -2,9 +2,21 @@
 
 **Defined in:** `dnpole.f`
 
+**Created:** 1980
+
 ## Description
 
-_No description available._
+
+r.w.king         mar 1980        subroutine dnpole
+calculate diurnal polar motion
+copied with minor modifications from vlbi3 subroutine written ori
+by d.s.robertson
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

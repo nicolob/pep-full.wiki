@@ -4,7 +4,15 @@
 
 ## Description
 
-_No description available._
+ENTRY ANALIZ
+ENTRY PRDICT(A,B,C)
+ENTRY PSRPAR(A)
+ENTRY PSRPHS(A)
+ENTRY SBFOUT(A,B)
+
+## Included Files
+
+_None._
 
 ## Arguments
 

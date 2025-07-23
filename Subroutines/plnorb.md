@@ -2,9 +2,18 @@
 
 **Defined in:** `plnorb.f`
 
+**Created:** 1970
+
 ## Description
 
-_No description available._
+
+n.beebe/r.king/r.reasenberg  sept 1970  subroutine plnorb
+computation of forces acting on artificial planetary orbiter
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

@@ -2,9 +2,15 @@
 
 **Defined in:** `cmpar3.f`
 
+**Created:** 1970
+
 ## Description
 
-_No description available._
+amuchastegui/ash -  june 1970 - subroutine cmpar3
+
+## Included Files
+
+_None._
 
 ## Arguments
 

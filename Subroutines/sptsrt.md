@@ -4,7 +4,12 @@
 
 ## Description
 
-_No description available._
+
+array dimensions
+
+## Included Files
+
+- `globdefs.inc`
 
 ## Arguments
 

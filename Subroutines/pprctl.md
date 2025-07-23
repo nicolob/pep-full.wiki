@@ -2,9 +2,19 @@
 
 **Defined in:** `pprctl.f`
 
+**Created:** 1977
+
 ## Description
 
-_No description available._
+program to control generation of partially pre-reduced
+normal equations
+p. macneil   april, 1977
+
+array dimensions
+
+## Included Files
+
+- `globdefs.inc`
 
 ## Arguments
 

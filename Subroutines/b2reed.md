@@ -2,9 +2,18 @@
 
 **Defined in:** `b2reed.f`
 
+**Created:** 1977 Jun
+
 ## Description
 
-_No description available._
+j.f.chandler  1977 jun   subroutine b2reed
+read s-body tape either forwards or backwards in time
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

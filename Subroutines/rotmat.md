@@ -2,9 +2,16 @@
 
 **Defined in:** `rotmat.f`
 
+**Created:** 1969
+
 ## Description
 
-_No description available._
+f amuchastegui/m ash - april 1969 - subroutine rotmat
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

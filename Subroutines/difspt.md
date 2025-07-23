@@ -2,9 +2,16 @@
 
 **Defined in:** `difspt.f`
 
+**Created:** 1980 May
+
 ## Description
 
-_No description available._
+subr. difspt - j.f.chandler - 1980 may
+compare input spot coordinates with saved (see difnom)
+
+## Included Files
+
+_None._
 
 ## Arguments
 

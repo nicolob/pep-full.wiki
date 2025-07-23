@@ -2,9 +2,16 @@
 
 **Defined in:** `radar.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+m.e.ash   jan 1967    subroutine radar
+radar observations of the sun,moon,planets are processed
+
+## Included Files
+
+_None._
 
 ## Arguments
 

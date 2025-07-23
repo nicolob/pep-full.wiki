@@ -2,9 +2,16 @@
 
 **Defined in:** `grdpun.f`
 
+**Created:** 1980 November
+
 ## Description
 
-_No description available._
+subr. grdpun - j.f.chandler - 1980 november
+punch grid model l-vector and parameters
+
+## Included Files
+
+_None._
 
 ## Arguments
 

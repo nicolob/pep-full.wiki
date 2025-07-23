@@ -4,7 +4,13 @@
 
 ## Description
 
-_No description available._
+arguments
+haracter*4 typobs(4),lab1(l1),lab2(l2)
+haracter*8 site
+
+## Included Files
+
+_None._
 
 ## Arguments
 

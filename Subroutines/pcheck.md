@@ -2,9 +2,19 @@
 
 **Defined in:** `pcheck.f`
 
+**Created:** 1969
+
 ## Description
 
-_No description available._
+
+m.e.ash  june 1969    subroutine pcheck
+consistency check for embary,moon,erotat,mrotat,planets,n-body
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

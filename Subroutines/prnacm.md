@@ -2,9 +2,18 @@
 
 **Defined in:** `prnacm.f`
 
+**Created:** 1979 April
+
 ## Description
 
-_No description available._
+subroutine prnacm - j.f.chandler - 1979 april
+print out a priori matrix, if any
+
+parameter
+
+## Included Files
+
+_None._
 
 ## Arguments
 

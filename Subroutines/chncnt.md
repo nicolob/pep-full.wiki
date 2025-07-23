@@ -2,9 +2,19 @@
 
 **Defined in:** `chncnt.f`
 
+**Created:** 1974
+
 ## Description
 
-_No description available._
+
+m.e.ash   may 1974   subroutine chncnt
+change central body for initial conditions
+
+parameters
+
+## Included Files
+
+_None._
 
 ## Arguments
 

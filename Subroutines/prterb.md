@@ -2,9 +2,18 @@
 
 **Defined in:** `prterb.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+
+m.e.ash     nov 1967       dummy subroutine prterb
+perturbing planet data set is updated
+
+
+## Included Files
+
+_None._
 
 ## Arguments
 

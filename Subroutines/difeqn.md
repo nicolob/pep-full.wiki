@@ -2,9 +2,18 @@
 
 **Defined in:** `difeqn.f`
 
+**Created:** 1980 May
+
 ## Description
 
-_No description available._
+subr. difeqn - j.f.chandler - 1980 may
+compare input eq.-eq. corrections with saved (see difnom)
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 

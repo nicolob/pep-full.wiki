@@ -2,9 +2,16 @@
 
 **Defined in:** `errtot.f`
 
+**Created:** 1967
+
 ## Description
 
-_No description available._
+m.e.ash   april 1967    subroutine errtot
+printout total error analysis
+
+## Included Files
+
+_None._
 
 ## Arguments
 

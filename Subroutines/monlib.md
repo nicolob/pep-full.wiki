@@ -2,9 +2,19 @@
 
 **Defined in:** `monlib.f`
 
+**Created:** 1968
+
 ## Description
 
-_No description available._
+
+ash/freed   oct 1968    subroutine monlib
+koziel formulation of moon rotation-libration
+modified sept 1972 by r.w.king to calculate angles for lunar
+rotation integration
+
+## Included Files
+
+_None._
 
 ## Arguments
 

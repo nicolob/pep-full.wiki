@@ -4,7 +4,8 @@ Some documentation of the PEP software.
 
 ## Contents
 
-- [Subroutine Index](Overview)
+- [Overview](pepstuff)
+- [Subroutine Index](Subroutines overview)
 
 This wiki provides detailed documentation of each subroutine, their purpose, inputs, outputs, and relationships.
 

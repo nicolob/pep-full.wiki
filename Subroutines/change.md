@@ -2,9 +2,19 @@
 
 **Defined in:** `change.f`
 
+**Created:** 1965
+
 ## Description
 
-_No description available._
+
+m.e.ash  april 1965   subroutine change
+optimized 1977 j.f.chandler
+
+arguments
+
+## Included Files
+
+_None._
 
 ## Arguments
 
