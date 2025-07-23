@@ -1,42 +1,38 @@
 # `pepmain`
 
-**Type:** other
+**Type:** main program
 
 **Defined in:** `pepmain.f`
 
-**Author:** m.e.ash
+**Author:** Ash
 
 **Created:** October 1969
 
 ## Description
 
-```
-|main      m.e.ash   oct 1969   main program (always in core storage)
+
+###main      m.e.ash   oct 1969   main program (always in core storage)
+
 Main program for PEP (Planetary Ephemeris Program)
 Designed to run on an IBM 360 model 67 computer using overlay, it
 now runs on an IBM 370 model 168 or any plug-compatible.
-```
+
+
 MAIN first calls subroutine [TIMDAT](timdat) to set the interval timers and
 determine the calendar date.  Then it calls subroutine [INPUT](input) to
 set up and read the input control and data constants.
 
 
-```fortran
 Then it enters the least squares analysis loop, incrementing the
-variable ITERAT each time through the loop.  A passage through
+variable [ITERAT](iterat) each time through the loop.  A passage through
 the loop consists of
-(1) numerical integrations of equations of motion and
-equations for partials of motion,
-(2) computation of observed minus theoretical value of
-observations and partial derivatives of theoretical
-value of observations with respect to parameters to
-be adjusted, and
-(3) formation and solution of normal equations and
-adjustment of parameters.
+1.  numerical integrations of equations of motion and equations for partials of motion,
+2.  computation of observed minus theoretical value of observations and partial derivatives of theoretical value of observations with respect to parameters to be adjusted, and
+3.  formation and solution of normal equations and adjustment of parameters.
+
+
+
 ```
-
-
-```fortran
 Upon exiting from the least squares analysis loop, one can:
 (1) compute theoretical value of dummy observations with
 newly adjusted parameters (skipped if no adjustments),
