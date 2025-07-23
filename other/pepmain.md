@@ -50,16 +50,17 @@ the loop consists of
                 feature).
 ```
 
-      The [block](blokdata1) data subroutine for MAIN has comment cards listing
-      (1) overlay structure of PEP;
-      (2) alphabetic list of all subroutines with for each subroutine
+
+The [block](blokdata1) data subroutine for MAIN has comment cards listing
+      1. overlay structure of PEP;
+      2. alphabetic list of all subroutines with for each subroutine
           its entry points, the overlay link in which it appears, the
           subroutines which call it and the subroutines it calls;
-      (3) alphabetic list of all labelled commons with for each labelled
+      3. alphabetic list of all labelled commons with for each labelled
           common its length (unreliable), the overlay link in which it
           appears and the subroutines which reference it.
  
-      INPUT and its subroutines have comment cards explaining all the
+[INPUT](input) and its subroutines have comment cards explaining all the
       input control and data constants.
  
 
