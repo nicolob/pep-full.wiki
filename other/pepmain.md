@@ -12,6 +12,13 @@
 
 ### main      m.e.ash   oct 1969   main program (always in core storage)
 
+```fortran-77
+      program PEPMAIN
+ 
+      implicit none
+```
+
+
 Main program for PEP (Planetary Ephemeris Program)
 Designed to run on an IBM 360 model 67 computer using overlay, it
 now runs on an IBM 370 model 168 or any plug-compatible.
@@ -29,67 +36,45 @@ the loop consists of
 2.  computation of observed minus theoretical value of observations and partial derivatives of theoretical value of observations with respect to parameters to be adjusted, and
 3.  formation and solution of normal equations and adjustment of parameters.
 
-```
-      The perturbing planet data sets can be updated at the completion
-      of each passage through the loop, but this feature is unused for
-      now because of the n-body integration feature.
+
+The perturbing planet data sets can be updated at the completion
+of each passage through the loop, but this feature is unused for
+now because of the n-body integration feature.
  
-      The time for each passage through the loop is printed out
-      and tapes can be saved before starting the next loop if desired.
+
+The time for each passage through the loop is printed out
+and tapes can be saved before starting the next loop if desired.
  
-      Upon exiting from the least squares analysis loop, one can:
-            (1) compute theoretical value of dummy observations with
-                newly adjusted parameters (skipped if no adjustments),
-            (2) predict new observed minus theory from old observed
-                minus theory, partials of observations and adjustments,
-            (3) punch adjusted parameters in format required by input
-                link so program can be restarted where this iteration
-                stopped, and
-            (4) calculate and save uncorrelated portion of observable
-                partial derivatives (mutually exclusive with predict
-                feature).
-```
+
+Upon exiting from the least squares analysis loop, one can:
+1. compute theoretical value of dummy observations with
+   newly adjusted parameters (skipped if no adjustments),
+2. predict new observed minus theory from old observed
+   minus theory, partials of observations and adjustments,
+3. punch adjusted parameters in format required by input
+   link so program can be restarted where this iteration
+   stopped, and
+4. calculate and save uncorrelated portion of observable
+   partial derivatives (mutually exclusive with predict
+   feature).
+
 
 
 The [block](blokdata1) data subroutine for MAIN has comment cards listing
-      1. overlay structure of PEP;
-      2. alphabetic list of all subroutines with for each subroutine
-          its entry points, the overlay link in which it appears, the
-          subroutines which call it and the subroutines it calls;
-      3. alphabetic list of all labelled commons with for each labelled
-          common its length (unreliable), the overlay link in which it
-          appears and the subroutines which reference it.
+1. overlay structure of PEP;
+2. alphabetic list of all subroutines with for each subroutine
+   its entry points, the overlay link in which it appears, the
+   subroutines which call it and the subroutines it calls;
+3. alphabetic list of all labelled commons with for each labelled
+   common its length (unreliable), the overlay link in which it
+   appears and the subroutines which reference it.
  
 [INPUT](input) and its subroutines have comment cards explaining all the
-      input control and data constants.
+input control and data constants.
  
 
 
-```
-Upon exiting from the least squares analysis loop, one can:
-(1) compute theoretical value of dummy observations with
-newly adjusted parameters (skipped if no adjustments),
-(2) predict new observed minus theory from old observed
-minus theory, partials of observations and adjustments,
-(3) punch adjusted parameters in format required by input
-link so program can be restarted where this iteration
-stopped, and
-(4) calculate and save uncorrelated portion of observable
-partial derivatives (mutually exclusive with predict
-feature).
-```
 
-
-```fortran
-The block data subroutine for MAIN has comment cards listing
-(1) overlay structure of PEP;
-(2) alphabetic list of all subroutines with for each subroutine
-its entry points, the overlay link in which it appears, the
-subroutines which call it and the subroutines it calls;
-(3) alphabetic list of all labelled commons with for each labelled
-common its length (unreliable), the overlay link in which it
-appears and the subroutines which reference it.
-```
 
 
 ```fortran
