@@ -1,0 +1,27 @@
+# `ls_angles`
+
+**Defined in:** `iau2000a.f`
+
+## Description
+
+ent = (epoch-dj2000) / 36525d0
+
+## Included Files
+
+_None._
+
+## Arguments
+
+- ...
+
+## Calls
+
+- ...
+
+## Called By
+
+- ...
+
+## Notes
+
+- ...
