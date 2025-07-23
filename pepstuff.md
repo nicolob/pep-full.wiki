@@ -108,21 +108,38 @@ damage.
 `bigtest.obsllr		tmn.obsllr		cpyobs`
 
 `bigtest.obspvmdl	tfr.obspvmdl		cpyobs`
+
 `bigtest.obspvmnc	tfr.obspvmnc		cpyobs`
+
 `bigtest.obstfl		tfl.obs			cpyobs`
+
 `bigtest.obstfr		tfr.obs			cpyobs`
+
 `bigtest.obstin		tin.obs			cpyobs`
+
 `bigtest.obstop		top.obstop		cpyobs`
+   
 `bigtest.tflw0		tfl.w0			convw0`
+
 `bigtest.pprsntin	tin.ppr			cpynrm`
+
 `bigtest.tfrtsne		tfr.tsne		cpynrm`
+
 `bigtest.tmnmoon		tmn.moon		cplntm`
+
 `bigtest.tmnmrot		tmn.mrot		cplntm`
+
 `bigtest.tmnntp1		tmn.ntp1		cpyobs`
+
 `bigtest.tmnntp72	tmn.ntp72		cpyobs`
+
 `bigtest.ttrsbody	ttr.sbody		intrlv`
+
 `ctatint.nbody740	tfr.ctatint		ctchar`
+
 `nbody.f311		nbody.v311		cpynbdy`
+
 `nbody.f443		nbody.v443		cpynbdy`
+
 `nbody.f452		nbody.v452		cpynbdy`
 
