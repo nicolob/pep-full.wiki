@@ -10,7 +10,7 @@
 
 ## Description
 
-```fortran
+```
 |main      m.e.ash   oct 1969   main program (always in core storage)
 Main program for PEP (Planetary Ephemeris Program)
 Designed to run on an IBM 360 model 67 computer using overlay, it
