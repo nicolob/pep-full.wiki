@@ -17,7 +17,7 @@ Designed to run on an IBM 360 model 67 computer using overlay, it
 now runs on an IBM 370 model 168 or any plug-compatible.
 
 
-MAIN first calls subroutine [TIMDAT](timdat) to set the interval timers and
+[MAIN](pepmain) first calls subroutine [TIMDAT](timdat) to set the interval timers and
 determine the calendar date.  Then it calls subroutine [INPUT](input) to
 set up and read the input control and data constants.
 
