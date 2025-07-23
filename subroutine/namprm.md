@@ -16,7 +16,7 @@ this run.  most names have two 8 character parts.  formats are
 sitename rad, long, lat, up, west, or north
 2.  equator - equinox corrections
 sitesrie denox, dequat, or dlat
-2a. sky corrections (star catalog error models)
+> 2a. sky corrections (star catalog error models)
 ctlgname nn
 3.  solar system parameters
 mass     bodyname
