@@ -8,7 +8,8 @@
 
 ## Description
 
-```fortran
+### d. white  april 1973  subroutine namprm
+
 generates an array of names for all parameters adjusted in
 this run.  most names have two 8 character parts.  formats are
 1.  observing site coordinates
@@ -45,7 +46,7 @@ first character of bodyname is minus sign, except for
 planets, which are called 'shpmrcry', etc.
 12. pulsar parameters
 plsrxxxx con(x)
-```
+
 
 
 ## Included Files
@@ -81,7 +82,7 @@ plsrxxxx con(x)
 - [ebcdi](ebcdi)
 - [hrmprm](hrmprm)
 - [mvc](mvc)
-- phsprm
+- [phsprm](phsprm)
 - [rbsprm](rbsprm)
 - shpprm
 - sptprm
