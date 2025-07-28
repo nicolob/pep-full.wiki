@@ -290,14 +290,14 @@ further.)
 
 - [analiz](analiz)
 - [compar](compar)
-- ebcdix
+- [ebcdix](ebcdix)
 - [input](input)
-- it
+- [it](it)
 - [moon](moon)
-- oprmsg
-- pagset
+- [oprmsg](oprmsg)
+- [pagset](pagset)
 - [planet](planet)
-- plog0
+- [plog0](plog0)
 - [prdict](prdict)
 - [prterb](prterb)
 - [punch](punch)
@@ -305,12 +305,16 @@ further.)
 - [suicid](suicid)
 - [timdat](timdat)
 - [timrit](timrit)
-- timrtc
+- [timrtc](timrtc)
 
 ## Called By
 
-- ...
+None
 
-## Notes
+## Include Files
 
-- ...
+- [blctrl](blctrl)
+- [crdbuf](crdbuf)
+-
+- [fcntrl](fcntrl)
+- [inodta](inodta)
